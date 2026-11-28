@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#031419" />
+  <title>Imad Ibrahim</title>
+  <meta name="description" content="Imad Ibrahim: Software Engineer. Cloud, backend and system design." />
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="nav" id="nav">
+    <div class="navin">
+      <a href="#top" class="brand" id="brand"></a>
+      <nav class="pill">
+        <a href="#about" data-s="about">About</a>
+        <a href="#skills" data-s="skills">Skills</a>
+        <a href="#experience" data-s="experience">Experience</a>
+        <a href="#projects" data-s="projects">Projects</a>
+        <a href="#writing" data-s="writing">Writing</a>
+        <span class="sep"></span>
+        <a id="pillGithub" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+      <div class="navr">
+        <button id="theme" class="iconbtn" aria-label="Toggle theme">Dark</button>
+        <a id="navResume" class="link" target="_blank" rel="noopener">Resume</a>
+        <a href="#contact" class="btn b-lav sm">Say hi</a>
+        <button class="menu" id="menuBtn">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="strip"><div class="marquee"><div class="track" id="track"></div></div></div>
+
+  <div class="sheet">
+    <section class="hero wrap" id="top">
+      <div class="htxt">
+        <p class="locchip" id="locChip"><i class="pulse"></i><span id="heroLoc"></span></p>
+        <h1>Hi, I’m <span id="firstName"></span>.</h1>
+        <p class="typed">I build <b id="typed"></b><i class="caret"></i></p>
+        <p class="sub" id="heroSub"></p>
+        <div class="actions">
+          <a href="#projects" class="btn b-dark">See my work</a>
+          <a id="heroResume" class="btn b-lav" target="_blank" rel="noopener">Download resume</a>
+        </div>
+        <div class="social" id="heroSocial"></div>
+      </div>
+      <div class="photo">
+        <div class="frame"><img id="photoImg" alt="Portrait" /></div>
+        <a class="float f1" href="#experience"><small>Currently</small><b id="fNowText"></b></a>
+        <a class="float f2" id="fPost" target="_blank" rel="noopener"><small>Latest article</small><b id="fPostTitle">Loading…</b></a>
+        <span class="float f3">Kubernetes · Terraform</span>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="about">
+      <div class="two">
+        <div>
+          <p class="eyebrow"><i class="dot"></i><span>About me</span></p>
+          <h2 class="big">A bit about me</h2>
+          <div id="aboutText"></div>
+        </div>
+        <div>
+          <div id="facts" class="facts"></div>
+          <div class="now" id="nowCard"><h4>Right now</h4><div id="now"></div></div>
+        </div>
+      </div>
+      <div id="certWrap" hidden>
+        <h4 class="lab">Certifications</h4>
+        <div id="certs" class="chips"></div>
+      </div>
+      <h4 class="lab">Highlights</h4>
+      <div id="hl" class="hl"></div>
+    </section>
+
+    <section class="wrap sec" id="skills">
+      <p class="eyebrow"><i class="dot"></i><span>Toolbox</span></p>
+      <h2 class="big">Skills</h2>
+      <div id="sgrid" class="sgrid"></div>
+    </section>
+
+    <section class="wrap sec" id="experience">
+      <p class="eyebrow"><i class="dot"></i><span>Journey</span></p>
+      <h2 class="big">Experience</h2>
+      <div class="tl" id="tl"></div>
+    </section>
+
+    <section class="wrap sec" id="projects">
+      <p class="eyebrow"><i class="dot"></i><span>Selected work</span></p>
+      <h2 class="big">Projects</h2>
+      <div id="projectGrid" class="pgrid"><p class="muted">Loading projects…</p></div>
+      <p class="more"><a id="githubAll" class="btn b-dark" target="_blank" rel="noopener">All repositories ↗</a></p>
+    </section>
+
+    <section class="wrap sec" id="writing">
+      <p class="eyebrow"><i class="dot"></i><span>Hashnode</span></p>
+      <h2 class="big">Writing</h2>
+      <div id="postWrap"></div>
+      <p class="more"><a id="blogAll" class="btn b-dark" target="_blank" rel="noopener">Read the blog ↗</a></p>
+    </section>
+  </div>
+
+  <footer class="foot wrap" id="contact">
+    <h2 class="big">Let’s talk.</h2>
+    <p class="sub">Got an idea, a role, or just want to say hi? My inbox is open.</p>
+    <div class="actions">
+      <a id="footMail" class="btn b-lav">Email me</a>
+      <button id="copyMail" class="btn b-ghost">Copy email</button>
+    </div>
+    <div class="fsocial" id="footLinks"></div>
+    <div class="fbottom">
+      <span id="footer"></span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
